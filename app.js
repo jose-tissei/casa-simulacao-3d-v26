@@ -979,7 +979,7 @@ function ventHtml() {
   return h + openHtml();
 }
 function openHtml() {
-  const O = stat.openings; if (!O || !O.openings.length) return '';
+  const O = stat.openings_study; if (!O || !O.openings.length) return '';
   const th = (...c) => '<tr>' + c.map(x => `<th>${x}</th>`).join('') + '</tr>', sg = v => (v > 0 ? '+' : '') + nf(v, 1);
   let h = `<h3>${X('What each window and glass door does', 'O que cada janela e porta de vidro faz')}</h3>${etag('energyplus', 'openfoam')}<div class="small">${X(
     'Each operable window and glass door kept shut for a whole year, one at a time (a full EnergyPlus run each). Hours above 26 °C it saves by being used: in its own room (all day and 8 h–18 h) and on average in the occupied rooms; PHFT points it adds.',
